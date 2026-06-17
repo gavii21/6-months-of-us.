@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
+<title>6 Months Of Us </title>
+
+<style>
+body{
+background:#f2e285;
+  background-color: #f7e48b;
+
+background-image:
+linear-gradient(90deg,
+rgba(255,255,255,0.3) 50%,
+transparent 50%),
+
+linear-gradient(
+rgba(255,255,255,0.3) 50%,
+transparent 50%);
+
+background-size: 40px 40px;
+font-family:Arial;
+text-align:center;
+padding-top:60px;
+
+  button{
+
+background:#f5d856;
+
+color:#faedf5;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:10px;
+
+font-size:30px;
+
+font-weight:bold;
+
+box-shadow:0 15px 15px rgba(10,1,1,0.15);
+
+  }
+}
+
+h1{
+color:#471124;
+}
+
+#days{
+font-size:80px;
+  font-family:'Quicksand',sans-serif;
+font-size:65px;
+font-weight:bold;
+margin-top:20px;
+margin-block-end:20px
+
+
+}
+</style>
+</head>
+
+<body>
+
+<h1>From the day we first met </h1>
+
+<h2>Since August 30, 2025</h2>
+
+
+
+<h2>Status: Running ❤️</h2>
+
+<h2>Love Level: Infinity</h2>
+
+  <h3> Since 18th dec 2025</h3>
+
+  
+
+<div id="days"></div>
+  
+
+  <button onclick="loveMessage()">
+Click Me 
+  </button>
+<button onclick="window.location.href='Memory book.html'">
+Open Memory Book
+</button>
+
+
+<script>
+
+const startDate = new Date("2025-12-18");
+const today = new Date();
+
+const diff = today - startDate;
+
+const days =
+Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("days").innerHTML =
+days + " Days together";
+  
+
+  function loveMessage(){
+alert("Your my favourite personnn everrrr ashwiniieeeeee, from friends to lovers we have had a sweet lil storyy. I LOVE YOU .");
+  }
+
+
+</script>
+
+</body>
+</html>
